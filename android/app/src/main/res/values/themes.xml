@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.BlitzID" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/vicroads_green</item>
+        <item name="colorPrimaryDark">@color/vicroads_dark</item>
+        <item name="colorAccent">@color/vicroads_green</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">@color/white</item>
+    </style>
+</resources>
